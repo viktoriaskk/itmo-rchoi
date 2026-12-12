@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17372d">
+  <meta name="description" content="Выберите блюда, настройте порции и соберите один список покупок.">
+  <title>На ужин — рецепты и список покупок</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#recipes" aria-label="На ужин, каталог"><span class="brand-icon" data-icon="brand"></span><span>на ужин<span class="brand-dot">.</span></span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#recipes" data-nav="recipes">Рецепты</a>
+        <a href="#menu" data-nav="menu">Моё меню</a>
+        <a href="#shopping" data-nav="shopping">Список покупок</a>
+      </nav>
+      <a class="header-menu" href="#menu"><span data-icon="basket"></span><span class="header-menu-label">Моё меню</span><b id="header-count">0</b></a>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#recipes"><span class="brand-icon" data-icon="brand"></span><span>на ужин<span class="brand-dot">.</span></span></a>
+      <small>Учебный проект ИТМО</small>
+      <a class="study-link" href="#study">Режим исследования</a>
+    </div>
+  </footer>
+  <div id="notification" class="toast" role="status" aria-live="polite"></div>
+  <noscript>Включите JavaScript, чтобы собирать меню и список покупок.</noscript>
+</body>
+</html>
